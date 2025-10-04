@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="color.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+    <table border="2px solid black" style="margin:auto; text-align:center; width:25% ; ">
+        <tr>
+            <td id="T1">1</td><td id="T2">2</td><td id="T3">3</td>
+
+        </tr>
+        <tr>
+            <td id="T4">4</td> <td id="T5">5</td> <td id="T6">6</td>
+        </tr>
+        <tr>
+            <td id="T7">7</td> <td id="T8">8</td> <td id="T9">9</td>
+        </tr>
+    </table>
+    <br>
+    <input type="text" name="box_setter" id="box_setter">
+    <input type="color" name="color_setter" id="color_setter">
+    <button type="button" onclick="setcolor()">Change</button>
+    </div>
+    <script>
+        function setcolor(){
+            let color = document.getElementById("color_setter").value;
+            let box = document.getElementById("box_setter").value;
+             if(box==1){
+                document.getElementById("T1").style.backgroundColor= color;
+            }
+            else if(box==2){
+                document.getElementById("T2").style.backgroundColor= color;
+            }
+            else if(box==3){
+                document.getElementById("T3").style.backgroundColor= color;
+            }
+           else if(box==4){
+                document.getElementById("T4").style.backgroundColor= color;
+            }
+           else if(box==5){
+                document.getElementById("T5").style.backgroundColor= color;
+            }
+           else if(box==6){
+                document.getElementById("T6").style.backgroundColor= color;
+            }
+           else if(box==7){
+                document.getElementById("T7").style.backgroundColor= color;
+            }
+           else if(box==8){
+                document.getElementById("T8").style.backgroundColor= color;
+            }
+           else if(box==9){
+                document.getElementById("T9").style.backgroundColor= color;
+            }
+            else if (box > 9){
+                window.alert("Enter value between 1 to 9");
+            }
+            
+            
+        }
+        </script>
+</body>
+</html>
